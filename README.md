@@ -1,8 +1,3 @@
-# File and Folder Manipulation Project
+# GitHub Copilot Succinctly demo code
 
-This project demonstrates file and folder manipulation using classes that inherit from an abstract base class.
-
-## Modules
-- `file_manipulation.py` contains `FileManipulator` for file operations.
-- `folder_manipulation.py` contains `FolderManipulator` for folder operations.
-- `base_path_manipulator.py` defines the shared abstract interface.
+This project contains the source code for the e-book "GitHub Copilot Succinctly".
